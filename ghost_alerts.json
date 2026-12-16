@@ -2288385,7 +2288385,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:01:35.346275+00:00"
+      "_first_seen": "2026-12-16T21:31:59.825791+00:00"
     },
     "5336253": {
       "alert_record_id": 5336253,
@@ -2289704,7 +2289704,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:01:19.225560+00:00"
+      "_first_seen": "2026-12-16T21:31:36.990968+00:00"
     },
     "5336341": {
       "alert_record_id": 5336341,
@@ -2289727,7 +2289727,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.3500,114.1300)",
-      "_first_seen": "2026-12-16T21:01:24.452654+00:00"
+      "_first_seen": "2026-12-16T21:31:44.743807+00:00"
     },
     "5336365": {
       "alert_record_id": 5336365,
@@ -2289750,7 +2289750,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:01:35.346291+00:00"
+      "_first_seen": "2026-12-16T21:31:59.825809+00:00"
     },
     "5336368": {
       "alert_record_id": 5336368,
@@ -2289773,7 +2289773,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:01:35.346293+00:00"
+      "_first_seen": "2026-12-16T21:31:59.825813+00:00"
     },
     "5336309": {
       "alert_record_id": 5336309,
@@ -2291212,7 +2291212,7 @@
       "user_down": 5,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:01:35.346295+00:00"
+      "_first_seen": "2026-12-16T21:31:59.825816+00:00"
     },
     "5336372": {
       "alert_record_id": 5336372,
@@ -2293227,7 +2293227,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:01:19.231535+00:00"
+      "_first_seen": "2026-12-16T21:31:36.997924+00:00"
     },
     "5336528": {
       "alert_record_id": 5336528,
@@ -2293250,7 +2293250,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:01:19.231550+00:00"
+      "_first_seen": "2026-12-16T21:31:36.997943+00:00"
     },
     "5336529": {
       "alert_record_id": 5336529,
@@ -2293273,7 +2293273,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:01:19.231554+00:00"
+      "_first_seen": "2026-12-16T21:31:36.997946+00:00"
     },
     "5336457": {
       "alert_record_id": 5336457,
@@ -2293296,7 +2293296,7 @@
       "user_down": 5,
       "image": null,
       "_source": "nearby24h(22.4000,113.9800)",
-      "_first_seen": "2026-12-16T21:01:28.933076+00:00"
+      "_first_seen": "2026-12-16T21:31:51.227427+00:00"
     },
     "5336458": {
       "alert_record_id": 5336458,
@@ -2293319,7 +2293319,7 @@
       "user_down": 1,
       "image": null,
       "_source": "nearby24h(22.4000,113.9800)",
-      "_first_seen": "2026-12-16T21:01:28.933136+00:00"
+      "_first_seen": "2026-12-16T21:31:51.227444+00:00"
     },
     "5336459": {
       "alert_record_id": 5336459,
@@ -2295262,7 +2295262,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:01:19.231556+00:00"
+      "_first_seen": "2026-12-16T21:31:36.997949+00:00"
     },
     "5336559": {
       "alert_record_id": 5336559,
@@ -2295285,7 +2295285,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:01:41.606131+00:00"
+      "_first_seen": "2026-12-16T21:32:08.816080+00:00"
     },
     "5336560": {
       "alert_record_id": 5336560,
@@ -2295308,7 +2295308,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:01:41.606145+00:00"
+      "_first_seen": "2026-12-16T21:32:08.816103+00:00"
     },
     "5336562": {
       "alert_record_id": 5336562,
@@ -2295331,7 +2295331,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:01:41.606146+00:00"
+      "_first_seen": "2026-12-16T21:32:08.816108+00:00"
     },
     "5336542": {
       "alert_record_id": 5336542,
@@ -2296338,7 +2296338,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.4000,113.9800)",
-      "_first_seen": "2026-12-16T21:01:28.933139+00:00"
+      "_first_seen": "2026-12-16T21:31:51.227447+00:00"
     },
     "5336608": {
       "alert_record_id": 5336608,
@@ -2296361,7 +2296361,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:01:35.346296+00:00"
+      "_first_seen": "2026-12-16T21:31:59.825818+00:00"
     },
     "5336640": {
       "alert_record_id": 5336640,
@@ -2296384,7 +2296384,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:01:41.606148+00:00"
+      "_first_seen": "2026-12-16T21:32:08.816110+00:00"
     },
     "5336676": {
       "alert_record_id": 5336676,
@@ -2296407,7 +2296407,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:01:41.606149+00:00"
+      "_first_seen": "2026-12-16T21:32:08.816113+00:00"
     },
     "5336588": {
       "alert_record_id": 5336588,
@@ -2298710,7 +2298710,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:01:35.346298+00:00"
+      "_first_seen": "2026-12-16T21:31:59.825820+00:00"
     },
     "5336687": {
       "alert_record_id": 5336687,
@@ -2299333,7 +2299333,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:31:36.990968+00:00"
+      "_first_seen": "2026-12-16T23:02:50.038020+00:00"
     },
     "5336517": {
       "alert_record_id": 5336517,
@@ -2299356,7 +2299356,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:31:36.997924+00:00"
+      "_first_seen": "2026-12-16T23:02:50.044585+00:00"
     },
     "5336528": {
       "alert_record_id": 5336528,
@@ -2299379,7 +2299379,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:31:36.997943+00:00"
+      "_first_seen": "2026-12-16T23:02:50.044606+00:00"
     },
     "5336529": {
       "alert_record_id": 5336529,
@@ -2299402,7 +2299402,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:31:36.997946+00:00"
+      "_first_seen": "2026-12-16T23:02:50.044609+00:00"
     },
     "5336568": {
       "alert_record_id": 5336568,
@@ -2299425,7 +2299425,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.3000,114.1800)",
-      "_first_seen": "2026-12-16T21:31:36.997949+00:00"
+      "_first_seen": "2026-12-16T23:02:50.044612+00:00"
     },
     "5336341": {
       "alert_record_id": 5336341,
@@ -2299448,7 +2299448,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.3500,114.1300)",
-      "_first_seen": "2026-12-16T21:31:44.743807+00:00"
+      "_first_seen": "2026-12-16T23:02:54.639724+00:00"
     },
     "5336457": {
       "alert_record_id": 5336457,
@@ -2299471,7 +2299471,7 @@
       "user_down": 5,
       "image": null,
       "_source": "nearby24h(22.4000,113.9800)",
-      "_first_seen": "2026-12-16T21:31:51.227427+00:00"
+      "_first_seen": "2026-12-16T23:02:58.188101+00:00"
     },
     "5336458": {
       "alert_record_id": 5336458,
@@ -2299494,7 +2299494,7 @@
       "user_down": 1,
       "image": null,
       "_source": "nearby24h(22.4000,113.9800)",
-      "_first_seen": "2026-12-16T21:31:51.227444+00:00"
+      "_first_seen": "2026-12-16T23:02:58.188118+00:00"
     },
     "5336589": {
       "alert_record_id": 5336589,
@@ -2299517,7 +2299517,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.4000,113.9800)",
-      "_first_seen": "2026-12-16T21:31:51.227447+00:00"
+      "_first_seen": "2026-12-16T23:02:58.188120+00:00"
     },
     "5336277": {
       "alert_record_id": 5336277,
@@ -2299540,7 +2299540,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:31:59.825791+00:00"
+      "_first_seen": "2026-12-16T23:03:03.578496+00:00"
     },
     "5336365": {
       "alert_record_id": 5336365,
@@ -2299563,7 +2299563,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:31:59.825809+00:00"
+      "_first_seen": "2026-12-16T23:03:03.578512+00:00"
     },
     "5336368": {
       "alert_record_id": 5336368,
@@ -2299586,7 +2299586,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:31:59.825813+00:00"
+      "_first_seen": "2026-12-16T23:03:03.578514+00:00"
     },
     "5336371": {
       "alert_record_id": 5336371,
@@ -2299609,7 +2299609,7 @@
       "user_down": 5,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:31:59.825816+00:00"
+      "_first_seen": "2026-12-16T23:03:03.578516+00:00"
     },
     "5336608": {
       "alert_record_id": 5336608,
@@ -2299632,7 +2299632,7 @@
       "user_down": 0,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:31:59.825818+00:00"
+      "_first_seen": "2026-12-16T23:03:03.578518+00:00"
     },
     "5336709": {
       "alert_record_id": 5336709,
@@ -2299655,7 +2299655,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.4500,114.0300)",
-      "_first_seen": "2026-12-16T21:31:59.825820+00:00"
+      "_first_seen": "2026-12-16T23:03:03.578520+00:00"
     },
     "5336559": {
       "alert_record_id": 5336559,
@@ -2299678,7 +2299678,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:32:08.816080+00:00"
+      "_first_seen": "2026-12-16T23:03:09.107767+00:00"
     },
     "5336560": {
       "alert_record_id": 5336560,
@@ -2299701,7 +2299701,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:32:08.816103+00:00"
+      "_first_seen": "2026-12-16T23:03:09.107783+00:00"
     },
     "5336562": {
       "alert_record_id": 5336562,
@@ -2299724,7 +2299724,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:32:08.816108+00:00"
+      "_first_seen": "2026-12-16T23:03:09.107785+00:00"
     },
     "5336640": {
       "alert_record_id": 5336640,
@@ -2299747,7 +2299747,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:32:08.816110+00:00"
+      "_first_seen": "2026-12-16T23:03:09.107788+00:00"
     },
     "5336676": {
       "alert_record_id": 5336676,
@@ -2299770,7 +2299770,7 @@
       "user_down": null,
       "image": null,
       "_source": "nearby24h(22.5000,114.1300)",
-      "_first_seen": "2026-12-16T21:32:08.816113+00:00"
+      "_first_seen": "2026-12-16T23:03:09.107789+00:00"
     }
   },
   "news": [
@@ -2301628,155 +2301628,16 @@
   ],
   "sponsors": [
     {
-      "sponsor_list_id": 51,
+      "sponsor_list_id": 56,
       "invitation_code": null,
-      "name": "AE86\n",
-      "address": "崇德街5號地舖",
-      "phone": "",
-      "description": "",
-      "lat": 22.452474,
-      "lng": 114.165692,
-      "up_vote": 0,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 62,
-      "invitation_code": null,
-      "name": "Uncle 3 優質食材專賣店",
-      "address": "大埔安富道 3 號",
-      "phone": "",
-      "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 1,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 63,
-      "invitation_code": null,
-      "name": "Banh mi pate  (vietnam genuine)",
-      "address": "Shop a,65sing woo road, happy valley ",
+      "name": "TEABUDDY 茶伴",
+      "address": "尖沙咀柯士甸道95號正記大樓地舖",
       "phone": "",
       "description": "",
       "lat": 0,
       "lng": 0,
       "up_vote": 0,
-      "down_vote": 1,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 59,
-      "invitation_code": null,
-      "name": "LLB Bistro",
-      "address": "上環荷李活道186-190A荷李活大樓地下C舖",
-      "phone": "35946790",
-      "description": "Restaurant and Bar",
-      "lat": 22.285396,
-      "lng": 114.148415,
-      "up_vote": 0,
       "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": "/sponsor/helper1667038318_0_59_1fae1c88529f7f33a761d497fc1aa9ca.jpeg",
-      "images": [
-        "/sponsor/helper1667038318_0_59_1fae1c88529f7f33a761d497fc1aa9ca.jpeg"
-      ]
-    },
-    {
-      "sponsor_list_id": 60,
-      "invitation_code": null,
-      "name": "come 2  me cafe craft ",
-      "address": "九龍城城南道66號地下",
-      "phone": "",
-      "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 2,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 53,
-      "invitation_code": null,
-      "name": "Foda Motorsports ",
-      "address": "荃灣柴灣角街35-45號裕豐工業大廈地下3號鋪",
-      "phone": "",
-      "description": "",
-      "lat": 22.373968229784,
-      "lng": 114.10747249701,
-      "up_vote": 3,
-      "down_vote": 2,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 68,
-      "invitation_code": null,
-      "name": "新希望單車",
-      "address": "元朗鳳攸北街11至15號益發大廈地下13A舖",
-      "phone": "",
-      "description": "",
-      "lat": 22.4434376,
-      "lng": 114.0331092,
-      "up_vote": 3,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": "/sponsor/helper1682075596_0_68_2abcf578c5a186d20c9fe5e64cc463bc.jpg",
-      "images": [
-        "/sponsor/helper1682075596_0_68_2abcf578c5a186d20c9fe5e64cc463bc.jpg"
-      ]
-    },
-    {
-      "sponsor_list_id": 65,
-      "invitation_code": null,
-      "name": "上水貨舖（大圍）",
-      "address": "大圍積壽里1-3號",
-      "phone": "",
-      "description": "",
-      "lat": 22.3486339,
-      "lng": 114.1298367,
-      "up_vote": 5,
-      "down_vote": 2,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 52,
-      "invitation_code": null,
-      "name": "登一設計廊",
-      "address": "銓通工業大廈3樓D室",
-      "phone": "",
-      "description": "",
-      "lat": 22.3730346,
-      "lng": 114.1065537,
-      "up_vote": 0,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 48,
-      "invitation_code": null,
-      "name": "創基一站式汽車服務有限公司",
-      "address": "葵涌葵昌路 17-19 號地下 A1B 鋪",
-      "phone": "26269563",
-      "description": "「勿忘初心」堅持用良心提供專業服務\n汽車維修保養, 政府驗車, 影音系統設計, 原廠防盜配置及防盜安裝, 泊車輔助系統, 行車記錄儀, 車身噴油, 內籠翻新, 深層清潔護理, 鍍膜, 冷氣除臭",
-      "lat": 22.364535,
-      "lng": 114.13316,
-      "up_vote": 20,
-      "down_vote": 4,
       "alert_type": "sponsor",
       "image": null,
       "images": []
@@ -2301799,60 +2301660,137 @@
       ]
     },
     {
-      "sponsor_list_id": 58,
+      "sponsor_list_id": 48,
       "invitation_code": null,
-      "name": "WD Auto Fashion Co",
-      "address": "土瓜灣九龍城道212號地下",
+      "name": "創基一站式汽車服務有限公司",
+      "address": "葵涌葵昌路 17-19 號地下 A1B 鋪",
+      "phone": "26269563",
+      "description": "「勿忘初心」堅持用良心提供專業服務\n汽車維修保養, 政府驗車, 影音系統設計, 原廠防盜配置及防盜安裝, 泊車輔助系統, 行車記錄儀, 車身噴油, 內籠翻新, 深層清潔護理, 鍍膜, 冷氣除臭",
+      "lat": 22.364535,
+      "lng": 114.13316,
+      "up_vote": 20,
+      "down_vote": 4,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 47,
+      "invitation_code": null,
+      "name": "富啟泰",
+      "address": "康樂街",
       "phone": "",
       "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 3,
+      "lat": 22.3196801,
+      "lng": 114.1680809,
+      "up_vote": 2,
       "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 55,
+      "sponsor_list_id": 75,
       "invitation_code": null,
-      "name": "香港馬會",
-      "address": "順寧道297",
-      "phone": "54090247",
-      "description": "香港賽馬會出邊電單車骨位",
-      "lat": 22.338794,
-      "lng": 114.156934,
-      "up_vote": 36,
-      "down_vote": 3,
+      "name": "千歲食品有限公司",
+      "address": "",
+      "phone": "39130929",
+      "description": "門市地址\n大圍隆亨街市60號鋪\n屯門美樂花園87號舖\n慈雲山街市10號鋪\n恆安街市32號鋪\n寶林街市64號鋪",
+      "lat": 22.374994,
+      "lng": 113.960971,
+      "up_vote": 0,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": "/sponsor/helper1700117341_0_75_b7b98b2490a33b7616188b279279e95e.jpeg",
+      "images": [
+        "/sponsor/helper1700117341_0_75_b7b98b2490a33b7616188b279279e95e.jpeg"
+      ]
+    },
+    {
+      "sponsor_list_id": 52,
+      "invitation_code": null,
+      "name": "登一設計廊",
+      "address": "銓通工業大廈3樓D室",
+      "phone": "",
+      "description": "",
+      "lat": 22.3730346,
+      "lng": 114.1065537,
+      "up_vote": 0,
+      "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 54,
+      "sponsor_list_id": 51,
       "invitation_code": null,
-      "name": "Cafe Cabin ",
-      "address": " Cafe Cabin (筲箕灣) 筲箕灣筲箕灣東大街4-10號東寶大廈地下3A號舖",
-      "phone": "64180635",
-      "description": "Café Cabin 店舖位於筲箕灣東大街東寶大廈地下3A鋪",
-      "lat": 22.280665,
-      "lng": 114.230436,
+      "name": "AE86\n",
+      "address": "崇德街5號地舖",
+      "phone": "",
+      "description": "",
+      "lat": 22.452474,
+      "lng": 114.165692,
+      "up_vote": 0,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 49,
+      "invitation_code": null,
+      "name": "旺角越男仔",
+      "address": "旺角廣華街12號",
+      "phone": "",
+      "description": "",
+      "lat": 22.316505365193,
+      "lng": 114.17329766817,
       "up_vote": 1,
-      "down_vote": 8,
+      "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 71,
+      "sponsor_list_id": 53,
       "invitation_code": null,
-      "name": "BBpro Motor",
-      "address": "茶果嶺道177號",
+      "name": "Foda Motorsports ",
+      "address": "荃灣柴灣角街35-45號裕豐工業大廈地下3號鋪",
+      "phone": "",
+      "description": "",
+      "lat": 22.373968229784,
+      "lng": 114.10747249701,
+      "up_vote": 3,
+      "down_vote": 2,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 73,
+      "invitation_code": null,
+      "name": "PhoSaigon ",
+      "address": "鰂魚涌海灣街27號地鋪",
       "phone": "",
       "description": "",
       "lat": 0,
       "lng": 0,
-      "up_vote": 0,
+      "up_vote": 7,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 62,
+      "invitation_code": null,
+      "name": "Uncle 3 優質食材專賣店",
+      "address": "大埔安富道 3 號",
+      "phone": "",
+      "description": "",
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 1,
       "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
@@ -2301889,45 +2301827,79 @@
       "images": []
     },
     {
-      "sponsor_list_id": 47,
+      "sponsor_list_id": 68,
       "invitation_code": null,
-      "name": "富啟泰",
-      "address": "康樂街",
+      "name": "新希望單車",
+      "address": "元朗鳳攸北街11至15號益發大廈地下13A舖",
       "phone": "",
       "description": "",
-      "lat": 22.3196801,
-      "lng": 114.1680809,
-      "up_vote": 2,
+      "lat": 22.4434376,
+      "lng": 114.0331092,
+      "up_vote": 3,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": "/sponsor/helper1682075596_0_68_2abcf578c5a186d20c9fe5e64cc463bc.jpg",
+      "images": [
+        "/sponsor/helper1682075596_0_68_2abcf578c5a186d20c9fe5e64cc463bc.jpg"
+      ]
+    },
+    {
+      "sponsor_list_id": 59,
+      "invitation_code": null,
+      "name": "LLB Bistro",
+      "address": "上環荷李活道186-190A荷李活大樓地下C舖",
+      "phone": "35946790",
+      "description": "Restaurant and Bar",
+      "lat": 22.285396,
+      "lng": 114.148415,
+      "up_vote": 0,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": "/sponsor/helper1667038318_0_59_1fae1c88529f7f33a761d497fc1aa9ca.jpeg",
+      "images": [
+        "/sponsor/helper1667038318_0_59_1fae1c88529f7f33a761d497fc1aa9ca.jpeg"
+      ]
+    },
+    {
+      "sponsor_list_id": 66,
+      "invitation_code": null,
+      "name": "Tuen Mun Moto Center ",
+      "address": "屯門建發街",
+      "phone": "",
+      "description": "",
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 7,
       "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 64,
+      "sponsor_list_id": 70,
       "invitation_code": null,
-      "name": "Clement",
-      "address": "元朗西菁街好信泰商場7號舖",
+      "name": "模型天堂paradise hobby",
+      "address": "九龍旺角廣華街1號仁安大廈地下21B舖",
       "phone": "",
       "description": "",
       "lat": 0,
       "lng": 0,
       "up_vote": 0,
-      "down_vote": 0,
+      "down_vote": 2,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 61,
+      "sponsor_list_id": 50,
       "invitation_code": null,
-      "name": "貫納地產",
-      "address": "元朗同樂街10-16號金華樓地下A鋪",
+      "name": "九鬼居酒屋",
+      "address": "銅鑼灣耀華街21 號地下7號舖",
       "phone": "",
       "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 4,
+      "lat": 22.277640892846,
+      "lng": 114.18195243851,
+      "up_vote": 0,
       "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
@@ -2301951,21 +2301923,94 @@
       ]
     },
     {
-      "sponsor_list_id": 75,
+      "sponsor_list_id": 69,
       "invitation_code": null,
-      "name": "千歲食品有限公司",
-      "address": "",
-      "phone": "39130929",
-      "description": "門市地址\n大圍隆亨街市60號鋪\n屯門美樂花園87號舖\n慈雲山街市10號鋪\n恆安街市32號鋪\n寶林街市64號鋪",
-      "lat": 22.374994,
-      "lng": 113.960971,
+      "name": "The Car Spa",
+      "address": "北角渣華道196-202號嘉富大廈一號店",
+      "phone": "",
+      "description": "",
+      "lat": 0,
+      "lng": 0,
       "up_vote": 0,
       "down_vote": 0,
       "alert_type": "sponsor",
-      "image": "/sponsor/helper1700117341_0_75_b7b98b2490a33b7616188b279279e95e.jpeg",
-      "images": [
-        "/sponsor/helper1700117341_0_75_b7b98b2490a33b7616188b279279e95e.jpeg"
-      ]
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 55,
+      "invitation_code": null,
+      "name": "香港馬會",
+      "address": "順寧道297",
+      "phone": "54090247",
+      "description": "香港賽馬會出邊電單車骨位",
+      "lat": 22.338794,
+      "lng": 114.156934,
+      "up_vote": 36,
+      "down_vote": 3,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 67,
+      "invitation_code": null,
+      "name": "彩虹美妝",
+      "address": "上水新勤街1號地舖",
+      "phone": "",
+      "description": "",
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 0,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 60,
+      "invitation_code": null,
+      "name": "come 2  me cafe craft ",
+      "address": "九龍城城南道66號地下",
+      "phone": "",
+      "description": "",
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 2,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 54,
+      "invitation_code": null,
+      "name": "Cafe Cabin ",
+      "address": " Cafe Cabin (筲箕灣) 筲箕灣筲箕灣東大街4-10號東寶大廈地下3A號舖",
+      "phone": "64180635",
+      "description": "Café Cabin 店舖位於筲箕灣東大街東寶大廈地下3A鋪",
+      "lat": 22.280665,
+      "lng": 114.230436,
+      "up_vote": 1,
+      "down_vote": 8,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
+    },
+    {
+      "sponsor_list_id": 61,
+      "invitation_code": null,
+      "name": "貫納地產",
+      "address": "元朗同樂街10-16號金華樓地下A鋪",
+      "phone": "",
+      "description": "",
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 4,
+      "down_vote": 0,
+      "alert_type": "sponsor",
+      "image": null,
+      "images": []
     },
     {
       "sponsor_list_id": 45,
@@ -2301989,25 +2302034,10 @@
       ]
     },
     {
-      "sponsor_list_id": 73,
+      "sponsor_list_id": 64,
       "invitation_code": null,
-      "name": "PhoSaigon ",
-      "address": "鰂魚涌海灣街27號地鋪",
-      "phone": "",
-      "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 7,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 56,
-      "invitation_code": null,
-      "name": "TEABUDDY 茶伴",
-      "address": "尖沙咀柯士甸道95號正記大樓地舖",
+      "name": "Clement",
+      "address": "元朗西菁街好信泰商場7號舖",
       "phone": "",
       "description": "",
       "lat": 0,
@@ -2302019,25 +2302049,10 @@
       "images": []
     },
     {
-      "sponsor_list_id": 66,
+      "sponsor_list_id": 71,
       "invitation_code": null,
-      "name": "Tuen Mun Moto Center ",
-      "address": "屯門建發街",
-      "phone": "",
-      "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 7,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 69,
-      "invitation_code": null,
-      "name": "The Car Spa",
-      "address": "北角渣華道196-202號嘉富大廈一號店",
+      "name": "BBpro Motor",
+      "address": "茶果嶺道177號",
       "phone": "",
       "description": "",
       "lat": 0,
@@ -2302049,61 +2302064,46 @@
       "images": []
     },
     {
-      "sponsor_list_id": 50,
+      "sponsor_list_id": 58,
       "invitation_code": null,
-      "name": "九鬼居酒屋",
-      "address": "銅鑼灣耀華街21 號地下7號舖",
+      "name": "WD Auto Fashion Co",
+      "address": "土瓜灣九龍城道212號地下",
       "phone": "",
       "description": "",
-      "lat": 22.277640892846,
-      "lng": 114.18195243851,
-      "up_vote": 0,
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 3,
       "down_vote": 0,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 67,
+      "sponsor_list_id": 65,
       "invitation_code": null,
-      "name": "彩虹美妝",
-      "address": "上水新勤街1號地舖",
+      "name": "上水貨舖（大圍）",
+      "address": "大圍積壽里1-3號",
       "phone": "",
       "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 0,
-      "down_vote": 0,
-      "alert_type": "sponsor",
-      "image": null,
-      "images": []
-    },
-    {
-      "sponsor_list_id": 70,
-      "invitation_code": null,
-      "name": "模型天堂paradise hobby",
-      "address": "九龍旺角廣華街1號仁安大廈地下21B舖",
-      "phone": "",
-      "description": "",
-      "lat": 0,
-      "lng": 0,
-      "up_vote": 0,
+      "lat": 22.3486339,
+      "lng": 114.1298367,
+      "up_vote": 5,
       "down_vote": 2,
       "alert_type": "sponsor",
       "image": null,
       "images": []
     },
     {
-      "sponsor_list_id": 49,
+      "sponsor_list_id": 63,
       "invitation_code": null,
-      "name": "旺角越男仔",
-      "address": "旺角廣華街12號",
+      "name": "Banh mi pate  (vietnam genuine)",
+      "address": "Shop a,65sing woo road, happy valley ",
       "phone": "",
       "description": "",
-      "lat": 22.316505365193,
-      "lng": 114.17329766817,
-      "up_vote": 1,
-      "down_vote": 0,
+      "lat": 0,
+      "lng": 0,
+      "up_vote": 0,
+      "down_vote": 1,
       "alert_type": "sponsor",
       "image": null,
       "images": []
@@ -2302111,7 +2302111,7 @@
   ],
   "meta": {
     "first_run": "2026-06-13T16:05:22.387838+00:00",
-    "last_poll": "2026-12-16T21:33:28.262167+00:00",
+    "last_poll": "2026-12-16T23:03:58.391528+00:00",
     "total_alerts": 96009
   },
   "config": {
